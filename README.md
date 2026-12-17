@@ -12,6 +12,12 @@ Ride six timed deliveries through Cairo. Start with 1 km in 60 seconds and finis
 | :---: | :---: |
 | ![Daytime ride between a microbus and a taxi](images/day.png) | ![Night ride by the Nile](images/ride.png) |
 
+## هدايا الطريق · Road pickups
+
+عدّي على البرق عشان تشغّل النيترو، وخد الدرع عشان يحميك من خبطة أو بقعة زيت. الساعة بتزوّدك ثانيتين. لمّ ٣ ورا بعض من غير ما تفوّت واحدة وخد ٣ ثواني كمان!
+
+Ride through the blue bolt for 2.6 seconds of nitro up to 180 km/h. A green shield blocks one impact or oil slick. A gold clock adds two seconds. Collect three in a row for another three seconds. Miss one and the streak resets.
+
 ## الورشة والدريفت · Garage and drifting
 
 افتح الورشة لتغيير ألوان الجاكيت والقفازات والموتوسيكل والعدّاد. فوق ٥٥ كم/س، لفّ مع الضغط على دريفت، وسيبه لما تظهر الإشارة عشان تنطلق. خلي بالك من الحفر وصناديق الفاكهة والأقماع والحواجز والزيت من أول مرحلة. لو عدّيت جنب عربية من غير خبطة فوق ١٠٠ كم/س، تكسب ثانية.
