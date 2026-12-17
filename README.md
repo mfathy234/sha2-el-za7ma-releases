@@ -4,9 +4,15 @@
 
 [![Bondo’ racing along the Nile](images/title.png)](https://mfathy234.github.io/sha2-el-za7ma-releases/play/)
 
-ست مشاوير لبندق في زحمة القاهرة. كل ما تخلّص مشوار، تفتح اللي بعده. خلي بالك، كل خبطة بتخصم من وقتك!
+ابدأ بست مشاوير في القاهرة، وبعدها افتح مشاوير من غير نهاية بين الأهرامات وإسكندرية والقاهرة القديمة والنيل. معاك ٣ قلوب في كل مشوار. خليك واخد بالك من التكاتك وعربيات الفاكهة!
 
-Ride six timed deliveries through Cairo. Start with 1 km in 60 seconds and finish with 2 km in 65 seconds. Each crash slows you down and costs two seconds per level. Finish your first delivery to unlock the scooter. Progress saves in this browser.
+Complete six Cairo deliveries to unlock endless rides through Giza, Alexandria, Old Cairo and the Nile. The scenery rotates each level. Distance and traffic vary as you advance. Each ride starts with three lives. A crash costs one life and two seconds per level, up to twelve seconds. Collect a red heart to recover a life. Avoid tuk-tuks and fruit carts.
+
+Use the bike button to switch rides. Finish levels 1, 2 and 3 to unlock the scooter, sport bike and touring bike. Each handles differently. Pause to check vehicles passed, hazards avoided, close calls, crashes, pickups and top speed.
+
+| الجيزة · Giza | إسكندرية · Alexandria |
+| :---: | :---: |
+| ![Giza ride](images/giza.png) | ![Alexandria ride](images/alexandria.png) |
 
 | كوبري أكتوبر · October Bridge | ليل الكورنيش · Corniche at night |
 | :---: | :---: |
@@ -16,7 +22,7 @@ Ride six timed deliveries through Cairo. Start with 1 km in 60 seconds and finis
 
 عدّي على البرق عشان تشغّل النيترو، وخد الدرع عشان يحميك من خبطة أو بقعة زيت. الساعة بتزوّدك ثانيتين. لمّ ٣ ورا بعض من غير ما تفوّت واحدة وخد ٣ ثواني كمان!
 
-Ride through the blue bolt for 2.6 seconds of nitro up to 180 km/h. A green shield blocks one impact or oil slick. A gold clock adds two seconds. Collect three in a row for another three seconds. Miss one and the streak resets.
+Ride through the blue bolt for 2.6 seconds of nitro up to 230 km/h on the starter bike. A green shield blocks one impact or oil slick. A gold clock adds two seconds. Collect three in a row for another three seconds. Miss one and the streak resets.
 
 ## الورشة والدريفت · Garage and drifting
 
