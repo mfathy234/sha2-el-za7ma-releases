@@ -4,9 +4,17 @@
 
 [![Bondo’ racing along the Nile](images/title.png)](https://mfathy234.github.io/sha2-el-za7ma-releases/play/)
 
-ابدأ بست مشاوير في القاهرة، وبعدها افتح مشاوير من غير نهاية بين الأهرامات وإسكندرية والقاهرة القديمة والنيل. الخبطة بتبطّأك بس من غير ما تخسر قلوب أو وقت إضافي. عدّي ٥ عربيات ورا بعض من غير خبطة عشان تشغّل النيترو. خليك واخد بالك من التكاتك وعربيات الفاكهة!
+ابدأ بست مشاوير في القاهرة، وبعدها افتح مشاوير من غير نهاية بين الأهرامات وإسكندرية والقاهرة القديمة والنيل. الزحمة بتتقل كل ما تقرّب من الزبون، والعربيات بتغيّر حارتها بإشارة، والميكروباص بيقف فجأة. الخبطة الجامدة بتاكل ٣ ثواني والخدش ثانية، فخلي عينك على الطريق. دوس كلاكس والعربية اللي قدامك توسّع، وعدّي قريب من العربيات عشان تضاعف نقطك.
 
-Complete six Cairo deliveries to unlock endless rides through Giza, Alexandria, Old Cairo and the Nile. The scenery rotates each level. Distance and traffic vary as you advance. Keep riding after a bump. You slow down and break your streak, with no life loss or time deduction. Pass five vehicles cleanly in a row to earn a two-second nitro rush. Avoid tuk-tuks and fruit carts.
+Complete six Cairo deliveries to unlock endless rides through Giza, Alexandria, Old Cairo and the Nile. Every ride starts calm, thickens into a jam and ends in a crowded finale with roadworks that close a lane. Cars signal before they change lanes and microbuses flash their brake lights before stopping dead. A square crash costs 3 seconds and most of your speed, a scrape costs 1 second, so riding blind runs the clock out. Tap **Horn** to make the car ahead move over. Close passes raise a score multiplier up to ×4; any crash resets it.
+
+## الجديد في ٠٫١٠ · New in 0.10
+
+- **زحمة بجد · A real jam.** Up to a dozen vehicles. Cars blink before they change lanes, microbuses flash their brake lights and stop dead, and traffic queues behind slow tuk-tuks. Every ride builds from a calm start to a jam to a finale with roadworks that close a lane.
+- **الخبطة ليها تمن · Crashes cost time.** A square crash costs 3 seconds and most of your speed, a scrape 1 second. Ride blind and the clock runs out.
+- **كلاكس · Horn.** Tap Horn (Space or H) and the car ahead moves over if there is room.
+- **ضاعف نقطك · Heat.** Close passes raise a multiplier up to ×4. Any crash resets it.
+- **إحساس الطريق · Feel.** Screen shake and a split-second freeze on crashes, a camera punch on close passes, slow motion when you split a gap, and new horn, crash and whoosh sounds. The bike has grip, countersteer and settles into its lane.
 
 ## شق الزحمة · Gap Rush
 
