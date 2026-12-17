@@ -12,6 +12,10 @@ Ride six timed deliveries through Cairo. Start with 1 km in 60 seconds and finis
 | :---: | :---: |
 | ![Daytime ride between a microbus and a taxi](images/day.png) | ![Night ride by the Nile](images/ride.png) |
 
+The new cockpit shows leather gloves, working instruments and a separate turquoise scooter. Look for six types of traffic, including a Cairo taxi, a microbus and a pickup carrying oranges.
+
+![Turquoise scooter on the Corniche](images/scooter.png)
+
 ## إزاي تلعب؟
 
 لفّ الموبايل بالعرض، اختار الطريق واضغط «العب». دوس بنزين بإيد ووجّه الموتوسيكل بالإيد التانية. لو خبطت هتبطّأ، والوقت لسه بيعدّي.
