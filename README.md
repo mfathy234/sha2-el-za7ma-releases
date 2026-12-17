@@ -8,7 +8,19 @@
 
 Complete six Cairo deliveries to unlock endless rides through Giza, Alexandria, Old Cairo and the Nile. The scenery rotates each level. Distance and traffic vary as you advance. Keep riding after a bump. You slow down and break your streak, with no life loss or time deduction. Pass five vehicles cleanly in a row to earn a two-second nitro rush. Avoid tuk-tuks and fruit carts.
 
-Use the bike button to switch rides. Finish levels 1, 2 and 3 to unlock the scooter, sport bike and touring bike. Each handles differently. Pause to check vehicles passed, hazards avoided, close calls, bumps, pickups and top speed.
+## شق الزحمة · Gap Rush
+
+عدّي بين العربيتين فوق ١٠٠ كم/س لما تشوف الأسهم الزرقا. عند المطب فرمل لحد ٩٠ أو أقل. كل مشوار بيديك من نجمة لتلاتة، وأحسن نتيجة هي اللي بتتحسب. اجمع ١ و٥ و١٠ نجوم عشان تفتح السكوتر والسبورت والتورينج.
+
+**Split the gap.** From level 2, follow the cyan arrows between two vehicles above 100 km/h. Turn them green by lining up with the gap. A clean split earns two close passes, two seconds on the clock, 75 bonus points and instant nitro.
+
+**Read the road.** Brake to 90 km/h or less at the yellow and black speed bumps for 100 points. Crossing faster causes a short skid and breaks your streak. The timer keeps running normally.
+
+**Earn tips.** Finish for one star. Earn another for five consecutive passes and another for three close passes. Two hits cap your rating at two stars, three or more at one. Only your best rating on each route counts. Collect 1, 5 and 10 stars for the scooter, sport and touring bikes. Previously unlocked bikes stay yours.
+
+| Gap Rush | Speed bump |
+| :---: | :---: |
+| ![Follow the cyan gap markers](images/gap.png) | ![Brake for a full-width bump](images/bump.png) |
 
 | الجيزة · Giza | إسكندرية · Alexandria |
 | :---: | :---: |
