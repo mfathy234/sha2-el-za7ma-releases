@@ -1,6 +1,6 @@
 # شق الزحمة · Sha2 El Za7ma
 
-[**العب دلوقتي · Play in your browser**](https://mfathy234.github.io/sha2-el-za7ma-releases/play/)
+[**العب دلوقتي · Play in your browser**](https://mfathy234.github.io/sha2-el-za7ma-releases/play/) · [**Download Android APK**](https://github.com/mfathy234/sha2-el-za7ma-releases/releases/latest/download/Sha2ElZa7ma.apk)
 
 [![Bondo’ racing along the Nile](images/title.png)](https://mfathy234.github.io/sha2-el-za7ma-releases/play/)
 
@@ -11,6 +11,14 @@ Ride six timed deliveries through Cairo. Start with 1 km in 60 seconds and finis
 | كوبري أكتوبر · October Bridge | ليل الكورنيش · Corniche at night |
 | :---: | :---: |
 | ![Daytime ride between a microbus and a taxi](images/day.png) | ![Night ride by the Nile](images/ride.png) |
+
+## الورشة والدريفت · Garage and drifting
+
+افتح الورشة لتغيير ألوان الجاكيت والقفازات والموتوسيكل والعدّاد. فوق ٥٥ كم/س، لفّ مع الضغط على دريفت، وسيبه لما تظهر الإشارة عشان تنطلق. من المرحلة التانية خليك واخد بالك من الأقماع والحواجز والزيت.
+
+Open **Garage** to customize jacket, gloves, paint accents and instrument lighting. Changes save automatically. Above 55 km/h, steer while holding **Drift** or **Space** for about half a second. Release on cue for a short boost. From level two, watch for cones, road barriers and slippery oil.
+
+![Garage preview](images/garage.png)
 
 The new cockpit shows leather gloves, working instruments and a separate turquoise scooter. Look for six types of traffic, including a Cairo taxi, a microbus and a pickup carrying oranges.
 
