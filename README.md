@@ -14,9 +14,9 @@ Ride six timed deliveries through Cairo. Start with 1 km in 60 seconds and finis
 
 ## الورشة والدريفت · Garage and drifting
 
-افتح الورشة لتغيير ألوان الجاكيت والقفازات والموتوسيكل والعدّاد. فوق ٥٥ كم/س، لفّ مع الضغط على دريفت، وسيبه لما تظهر الإشارة عشان تنطلق. من المرحلة التانية خليك واخد بالك من الأقماع والحواجز والزيت.
+افتح الورشة لتغيير ألوان الجاكيت والقفازات والموتوسيكل والعدّاد. فوق ٥٥ كم/س، لفّ مع الضغط على دريفت، وسيبه لما تظهر الإشارة عشان تنطلق. خلي بالك من الحفر وصناديق الفاكهة والأقماع والحواجز والزيت من أول مرحلة. لو عدّيت جنب عربية من غير خبطة فوق ١٠٠ كم/س، تكسب ثانية.
 
-Open **Garage** to customize jacket, gloves, paint accents and instrument lighting. Changes save automatically. Above 55 km/h, steer while holding **Drift** or **Space** for about half a second. Release on cue for a short boost. From level two, watch for cones, road barriers and slippery oil.
+Open **Garage** to customize jacket, gloves, paint accents and instrument lighting. Changes save automatically. Above 55 km/h, steer while holding **Drift** or **Space** for about half a second. Release on cue for a short boost. Watch for potholes, crates, cones, road barriers and slippery oil from level one. Pass close to moving traffic above 100 km/h without a collision to earn one extra second.
 
 ![Garage preview](images/garage.png)
 

@@ -3,9 +3,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>شق الزحمة · Sha2 El Za7ma</title>
-<link rel="stylesheet" href="style.css?v=0.4.0">
+<link rel="stylesheet" href="style.css?v=0.5.0">
 
 <main>
+<div id="bootError" hidden>تعذّر تشغيل اللعبة. جرّب تاني أو حدّث Android System WebView.<br>Game could not load. Retry or update Android System WebView.<br><button onclick="location.reload()">إعادة المحاولة · Retry</button></div>
+<script>
+(function () {
+  if (location.pathname === '/android_asset/index.html' && location.hash) {
+    try {
+      var slots = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+      ['completed','mint','garage'].forEach(function (key,i) {
+        if (typeof slots[i] === 'string' && localStorage.getItem('za7ma.'+key) === null)
+          localStorage.setItem('za7ma.'+key,slots[i]);
+      });
+      history.replaceState(null,'',location.pathname);
+    } catch (ignored) { /* Continue with local saves if migration is unavailable. */ }
+  }
+  function failed() { document.getElementById('bootError').hidden = false; }
+  window.addEventListener('error', failed);
+  window.addEventListener('load', function () { if (!window.rideReady) failed(); });
+})();
+</script>
 <img hidden id="sky" src="assets/nile.png" alt="">
 <img hidden id="rider" src="assets/rider.png" alt="">
 <img hidden id="mint" src="assets/mint.png" alt="">
@@ -27,5 +45,5 @@
 <section id="overlay" hidden><article><h1></h1><p></p><button id="resume"></button> <button id="home"></button></article></section>
 </main>
 <aside>لفّ الموبايل بالعرض · Rotate to landscape</aside>
-<script src="ride.js?v=0.4.0"></script>
+<script src="ride.js?v=0.5.0"></script>
 </html>
