@@ -8,6 +8,10 @@
 
 Complete six Cairo deliveries to unlock endless rides through Giza, Alexandria, Old Cairo and the Nile. Every ride starts calm, thickens into a jam and ends in a crowded finale with roadworks that close a lane. Cars signal before they change lanes and microbuses flash their brake lights before stopping dead. A square crash costs 3 seconds and most of your speed, a scrape costs 1 second, so riding blind runs the clock out. Tap **Horn** to make the car ahead move over. Close passes raise a score multiplier up to ×4; any crash resets it.
 
+## الجديد في ٠٫١٢٫١ · New in 0.12.1
+
+- **Steadier view:** the horizon stays level, a shaky hand no longer moves the bike, and the road sways less. This fixes the dizzy feeling in 0.12.0.
+
 ## الجديد في ٠٫١٢ · New in 0.12
 
 - **Tilt places the bike:** about 11° of tilt puts you one lane over, and holding the phone level brings you back to the middle. The bike no longer drifts when you shift in your seat.
