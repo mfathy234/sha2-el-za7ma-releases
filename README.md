@@ -8,6 +8,12 @@
 
 Complete six Cairo deliveries to unlock endless rides through Giza, Alexandria, Old Cairo and the Nile. Every ride starts calm, thickens into a jam and ends in a crowded finale with roadworks that close a lane. Cars signal before they change lanes and microbuses flash their brake lights before stopping dead. A square crash costs 3 seconds and most of your speed, a scrape costs 1 second, so riding blind runs the clock out. Tap **Horn** to make the car ahead move over. Close passes raise a score multiplier up to ×4; any crash resets it.
 
+## الجديد في ٠٫١١ · New in 0.11
+
+- **Tilt to steer:** on phones, tilt left or right like handlebars. Hold the right side of the screen for gas and the left side to brake. Horn and Wheelie sit beside the speedometer. **Controls** on the title screen switches back to buttons.
+- **Wheelie (ويلي):** hold Wheelie above 70 km/h to earn points every second, but steering gets heavy. Hold it too long, or crash, and you go down.
+- **Endless jam (زحمة بلا آخر ∞):** no finish line. Every 1000 m a customer adds time while the traffic gets thicker. Your longest ride is saved.
+
 ## الجديد في ٠٫١٠ · New in 0.10
 
 - **زحمة بجد · A real jam.** Up to a dozen vehicles. Cars blink before they change lanes, microbuses flash their brake lights and stop dead, and traffic queues behind slow tuk-tuks. Every ride builds from a calm start to a jam to a finale with roadworks that close a lane.
