@@ -1,4 +1,6 @@
-# شق الزحمة · Sha2 El Za7ma
+# ملك الطريق · Malek El Tari2
+
+*King of the Road. Formerly شق الزحمة · Sha2 El Za7ma.*
 
 [**العب دلوقتي · Play in your browser**](https://mfathy234.github.io/sha2-el-za7ma-releases/play/) · [**Download Android APK**](https://github.com/mfathy234/sha2-el-za7ma-releases/releases/latest/download/Sha2ElZa7ma.apk)
 
@@ -7,6 +9,12 @@
 ابدأ بست مشاوير في القاهرة، وبعدها افتح مشاوير من غير نهاية بين الأهرامات وإسكندرية والقاهرة القديمة والنيل. الزحمة بتتقل كل ما تقرّب من الزبون، والعربيات بتغيّر حارتها بإشارة، والميكروباص بيقف فجأة. الخبطة الجامدة بتاكل ٣ ثواني والخدش ثانية، فخلي عينك على الطريق. دوس كلاكس والعربية اللي قدامك توسّع، وعدّي قريب من العربيات عشان تضاعف نقطك.
 
 Complete six Cairo deliveries to unlock endless rides through Giza, Alexandria, Old Cairo and the Nile. Every ride starts calm, thickens into a jam and ends in a crowded finale with roadworks that close a lane. Cars signal before they change lanes and microbuses flash their brake lights before stopping dead. A square crash costs 3 seconds and most of your speed, a scrape costs 1 second, so riding blind runs the clock out. Tap **Horn** to make the car ahead move over. Close passes raise a score multiplier up to ×4; any crash resets it.
+
+## الجديد في ٠٫١٤ · New in 0.14
+
+- **New name: ملك الطريق · Malek El Tari2 (King of the Road).**
+- **New main menu:** a racing-HUD design with the Changa and Tajawal fonts. The live road plays behind the menu instead of the old cover picture.
+- **Photographic finish:** distance haze, a night colour grade, your headlight on the asphalt, a lens vignette and light film grain.
 
 ## الجديد في ٠٫١٣ · New in 0.13
 
@@ -90,4 +98,4 @@ The new cockpit shows leather gloves, working instruments and a separate turquoi
 - **Keyboard** — Use the arrow keys or WASD. Escape pauses the ride.
 - **Language** — Tap EN or عربي on the title screen.
 
-This public repository hosts the web prototype and screenshots. The development repository is private. [Lalezar font license](play/assets/Lalezar-OFL.txt).
+This public repository hosts the web prototype and screenshots. The development repository is private. Font licenses: [Changa](play/assets/Changa-OFL.txt), [Tajawal](play/assets/Tajawal-OFL.txt).
